@@ -2,11 +2,11 @@
 
 # Hi, I'm Swarnali Mollick 👋
 
-### Data Scientist | Applied AI
+### Data Scientist
 
 **MSc student in AI & Data Engineering at Ca' Foscari University of Venice**
 
-📍 Venice, Italy · Open to Data Science, and Applied AI opportunities
+📍 Venice, Italy · Open to Data Science
 
 [Portfolio](https://swarnalimollick.vercel.app) ·
 [LinkedIn](https://www.linkedin.com/in/s-mollick/) ·
@@ -19,7 +19,7 @@
 
 ## About Me
 
-I am an aspiring Data Scientist with experience transforming raw data into meaningful insights, predictive models and practical AI products. My work covers data cleaning, exploratory analysis, feature engineering, statistical modelling, machine learning, model evaluation and deployment. I build intelligent systems that transform raw data into deployable AI applications.
+I am an aspiring Data Scientist with experience transforming raw data into meaningful insights, predictive models and practical AI products. My work covers data cleaning, exploratory analysis, feature engineering, statistical modelling, machine learning, model evaluation and deployment. 
 
 - 🎓 Pursuing an MSc in **AI & Data Engineering** at **Ca' Foscari University of Venice**
 - 📊 Focused on **Data Science**, **statistical analysis**, **machine learning** and **business problem-solving**
@@ -28,7 +28,7 @@ I am an aspiring Data Scientist with experience transforming raw data into meani
 - 🔬 Contributed to research in healthcare analytics, biomedical prediction, environmental modelling and data mining
 - 🛠️ Developing production-ready skills in Python, Pandas, SQL, testing, FastAPI and Docker
 - 🧠 Currently exploring Graph Neural Networks for financial-market intelligence
-- 💼 Open to Data Scientist roles and applied AI Engineering opportunities in Italy and Europe
+- 💼 Open to Data Scientist roles in Italy and Europe
 
 ---
 
