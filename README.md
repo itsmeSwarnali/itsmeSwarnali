@@ -41,7 +41,7 @@ I am an aspiring Data Scientist with experience transforming raw data into meani
 | **Machine Learning** | Scikit-learn, Model Evaluation |
 | **Deep Learning & AI** | PyTorch, TensorFlow, Transformers, NLP, RAG |
 | **Data & Distributed Systems** | PySpark, Apriori, SON, ChromaDB |
-| **Applications & Deployment** | FastAPI, REST APIs, Streamlit, Docker, Hugging Face Hub | |
+| **Applications & Deployment** | FastAPI, REST APIs, Streamlit, Docker, Hugging Face Hub |
 | **Visualisation** | Power BI, Matplotlib, Seaborn, Plotly |
 | **Development** | Git, GitHub, Jupyter Notebook, VS Code |
 
