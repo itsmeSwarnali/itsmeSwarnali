@@ -52,11 +52,12 @@ I am an aspiring Data Scientist with experience transforming raw data into meani
 | Project | What I Built | Evidence |
 |---|---|---|
 | **Customer Churn ML API** | Compared Logistic Regression, Random Forest and XGBoost for telecom churn prediction, then served the selected pipeline through FastAPI and Docker. | [Repository](https://github.com/itsmeSwarnali/customer-churn-prediction-with-FastAPI-Docker-Deployment) |
-| **AI/NLP Learning Assistant** | Built a RAG-based assistant using indexed AI/NLP notes, semantic retrieval, intent classification, conversation history and image analysis. | [Repository](https://github.com/itsmeSwarnali/AI-NLP-learning-Assistant-Chatbot_RAG) · [Live App](https://ai-nlp-learning-assistant.streamlit.app/) |
-| **Retail Sales Prediction** | Analysed more than one million Rossmann sales records, engineered business and calendar features, and compared five regression models. | [Repository](https://github.com/itsmeSwarnali/Retail-Sales-Prediction) |
+| **AI/NLP Learning Assistant** | Built a RAG-based assistant using indexed AI/NLP notes, semantic retrieval, intent classification, conversation history and image analysis. | [Repository](https://github.com/itsmeSwarnali/AI-NLP-Learning-Assistant-RAG) · [Live App](https://ai-nlp-learning-assistant.streamlit.app/) |
+| **Retail Sales Prediction and Business Analytics** | Analysed more than one million Rossmann sales records, engineered business and calendar features, and compared five regression models. | [Repository](https://github.com/itsmeSwarnali/Retail-Sales-Prediction-Business-Analytics) |
+| **Financial Sentiment Classification** | Compared fine-tuned DistilBERT with few-shot Llama 3.1; achieved 85.8% accuracy and 82.0% macro-F1 with DistilBERT. | [Repository](https://github.com/itsmeSwarnali/financial-sentiment-distilbert-vs-llm) |
 | **Air Quality GAM Analysis** | Combined pollution and weather data, investigated missingness, applied PCA-based imputation and modelled nonlinear AQI relationships using Generalized Additive Models. | [Repository](https://github.com/itsmeSwarnali/Air_Quality_Predictor) |
 | **Spark SON Frequent Itemsets** | Implemented distributed frequent-itemset mining with local Apriori, SON passes, candidate pruning and Spark RDD processing. | [Repository](https://github.com/itsmeSwarnali/Frequent_Itemset_Mining_Spark_SON) |
-| **Venice CO₂ Data Explorer** | Developed a multi-page Streamlit application with interactive Plotly visualisations and a Folium-based map of CO₂ observations in Venice. | [Repository](https://github.com/itsmeSwarnali/Venice_CO2_Phase3) |
+| **Venice CO₂ Data Explorer** | Developed a multi-page Streamlit application with interactive Plotly visualisations and a Folium-based map of CO₂ observations in Venice. | [Repository](https://github.com/itsmeSwarnali/VeniceEnvironmentalDataExplorer) |
 
 Explore the complete project collection and detailed case studies on my **[portfolio website](https://swarnalimollick.vercel.app)**.
 
